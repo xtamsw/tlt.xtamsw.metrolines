@@ -1,0 +1,59 @@
+{
+  "manifestVersion": 1,
+  "checkApkUpdates": true,
+  "cities": [
+    {
+      "id": "tolyatti",
+      "name": "Тольятти",
+      "version": 1,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/tolyatti_map.json"
+    },
+    {
+      "id": "moscow",
+      "name": "Москва",
+      "version": 1,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/moscow_map.json"
+    },
+    {
+      "id": "saint_petersburg",
+      "name": "Санкт-Петербург",
+      "version": 1,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/saint_petersburg_map.json"
+    },
+    {
+      "id": "kazan",
+      "name": "Казань",
+      "version": 1,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/kazan_map.json"
+    },
+    {
+      "id": "samara",
+      "name": "Самара",
+      "version": 1,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/samara_map.json"
+    },
+    {
+      "id": "novosibirsk",
+      "name": "Новосибирск",
+      "version": 1,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/novosibirsk_map.json"
+    }
+  ],
+  "dailyChallenge": {
+    "date": "2026-12-21",
+    "cityId": "tolyatti",
+    "title": "Час пик в Автозаводском",
+    "description": "Доставьте 150 пассажиров, не допустив перегрузки сети.",
+    "targetPassengers": 150,
+    "conditions": [
+      "difficulty: MEDIUM",
+      "day <= 3"
+    ]
+  }
+}
