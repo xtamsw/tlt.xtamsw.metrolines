@@ -43,6 +43,13 @@
       "version": 1,
       "minAppVersion": 11,
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/novosibirsk_map.json"
+    },
+    {
+      "id": "omsk",
+      "name": "Омск",
+      "version": 1,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/omsk_map.json"
     }
   ],
   "dailyChallenge": {
