@@ -1,5 +1,5 @@
 {
-  "manifestVersion": 1,
+  "manifestVersion": 2,
   "checkApkUpdates": true,
   "cities": [
     {
@@ -52,6 +52,11 @@
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/omsk_map.json"
     }
   ],
+  "russia": {
+    "version": 1,
+    "minAppVersion": 1,
+    "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/russia.json"
+  },
   "dailyChallenge": {
     "date": "2026-12-21",
     "cityId": "tolyatti",
