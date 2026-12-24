@@ -10,11 +10,18 @@
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/tolyatti_map.json"
     },
     {
-      "id": "moscow",
-      "name": "Москва",
+      "id": "samara",
+      "name": "Самара",
+      "version": 2,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/samara_map.json"
+    },
+    {
+      "id": "omsk",
+      "name": "Омск",
       "version": 1,
       "minAppVersion": 11,
-      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/moscow_map.json"
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/omsk_map.json"
     },
     {
       "id": "saint_petersburg",
@@ -24,6 +31,13 @@
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/saint_petersburg_map.json"
     },
     {
+      "id": "moscow",
+      "name": "Москва",
+      "version": 1,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/moscow_map.json"
+    },
+    {
       "id": "kazan",
       "name": "Казань",
       "version": 1,
@@ -31,25 +45,11 @@
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/kazan_map.json"
     },
     {
-      "id": "samara",
-      "name": "Самара",
-      "version": 2,
-      "minAppVersion": 11,
-      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/samara_map.json"
-    },
-    {
       "id": "novosibirsk",
       "name": "Новосибирск",
       "version": 1,
       "minAppVersion": 11,
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/novosibirsk_map.json"
-    },
-    {
-      "id": "omsk",
-      "name": "Омск",
-      "version": 1,
-      "minAppVersion": 11,
-      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/omsk_map.json"
     }
   ],
   "russia": {
