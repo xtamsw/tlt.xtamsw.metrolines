@@ -53,8 +53,8 @@
     }
   ],
   "russia": {
-    "version": 1,
-    "minAppVersion": 1,
+    "version": 2,
+    "minAppVersion": 11,
     "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/russia.json"
   },
   "dailyChallenge": {
