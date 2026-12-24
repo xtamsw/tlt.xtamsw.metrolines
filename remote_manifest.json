@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "checkApkUpdates": true,
+  "checkApkUpdates": false,
   "cities": [
     {
       "id": "tolyatti",
