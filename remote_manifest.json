@@ -31,6 +31,13 @@
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/novosibirsk_map.json"
     },
     {
+      "id": "kazan",
+      "name": "Казань",
+      "version": 2,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/kazan_map.json"
+    },
+    {
       "id": "saint_petersburg",
       "name": "Санкт-Петербург",
       "version": 3,
@@ -43,13 +50,6 @@
       "version": 1,
       "minAppVersion": 11,
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/moscow_map.json"
-    },
-    {
-      "id": "kazan",
-      "name": "Казань",
-      "version": 1,
-      "minAppVersion": 11,
-      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/kazan_map.json"
     }
   ],
   "russia": {
