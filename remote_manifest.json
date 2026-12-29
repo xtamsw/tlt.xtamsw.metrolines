@@ -33,7 +33,7 @@
     {
       "id": "kazan",
       "name": "Казань",
-      "version": 2,
+      "version": 3,
       "minAppVersion": 11,
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/kazan_map.json"
     },
