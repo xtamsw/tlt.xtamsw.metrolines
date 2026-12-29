@@ -40,7 +40,7 @@
     {
       "id": "saint_petersburg",
       "name": "Санкт-Петербург",
-      "version": 3,
+      "version": 4,
       "minAppVersion": 11,
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/saint_petersburg_map.json"
     },
