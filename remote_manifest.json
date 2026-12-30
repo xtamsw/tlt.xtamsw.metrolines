@@ -45,6 +45,13 @@
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/kazan_map.json"
     },
     {
+      "id": "irkutsk",
+      "name": "Иркутск",
+      "version": 4,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/irkutsk_map.json"
+    },
+    {
       "id": "saint_petersburg",
       "name": "Санкт-Петербург",
       "version": 4,
