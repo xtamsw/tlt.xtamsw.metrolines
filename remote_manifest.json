@@ -17,6 +17,13 @@
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/samara_map.json"
     },
     {
+      "id": "ekaterinburg",
+      "name": "Екатеринбург",
+      "version": 4,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/ekaterinburg_map.json"
+    },
+    {
       "id": "omsk",
       "name": "Омск",
       "version": 4,
