@@ -73,6 +73,13 @@
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/rostov_on_don_map.json"
     },
     {
+      "id": "krasnoyarsk",
+      "name": "Красноярск",
+      "version": 6,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/krasnoyarsk_map.json"
+    },
+    {
       "id": "saint_petersburg",
       "name": "Санкт-Петербург",
       "version": 6,
