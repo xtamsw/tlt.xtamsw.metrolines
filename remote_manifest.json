@@ -96,7 +96,7 @@
     {
       "id": "baku",
       "name": "Баку",
-      "version": 6,
+      "version": 7,
       "minAppVersion": 11,
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/baku_map.json"
     },
