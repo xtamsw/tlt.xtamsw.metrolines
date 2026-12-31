@@ -87,6 +87,13 @@
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/nizhny_novgorod_map.json"
     },
     {
+      "id": "sochi",
+      "name": "Сочи",
+      "version": 6,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/sochi_map.json"
+    },
+    {
       "id": "saint_petersburg",
       "name": "Санкт-Петербург",
       "version": 6,
