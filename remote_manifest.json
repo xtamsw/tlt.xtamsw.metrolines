@@ -66,6 +66,13 @@
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/khabarovsk_map.json"
     },
     {
+      "id": "rostov_on_don",
+      "name": "Ростов-на-Дону",
+      "version": 6,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/rostov_on_don_map.json"
+    },
+    {
       "id": "saint_petersburg",
       "name": "Санкт-Петербург",
       "version": 6,
