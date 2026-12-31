@@ -68,7 +68,7 @@
     {
       "id": "moscow",
       "name": "Москва",
-      "version": 4,
+      "version": 5,
       "minAppVersion": 11,
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/moscow_map.json"
     }
