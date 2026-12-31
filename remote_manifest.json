@@ -5,7 +5,7 @@
     {
       "id": "tolyatti",
       "name": "Тольятти",
-      "version": 4,
+      "version": 5,
       "minAppVersion": 11,
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/tolyatti_map.json"
     },
