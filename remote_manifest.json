@@ -33,7 +33,7 @@
     {
       "id": "novosibirsk",
       "name": "Новосибирск",
-      "version": 4,
+      "version": 6,
       "minAppVersion": 11,
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/novosibirsk_map.json"
     },
