@@ -24,6 +24,13 @@
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/ekaterinburg_map.json"
     },
     {
+      "id": "chelyabinsk",
+      "name": "Челябинск",
+      "version": 6,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/chelyabinsk_map.json"
+    },
+    {
       "id": "izhevsk",
       "name": "Ижевск",
       "version": 6,
