@@ -24,6 +24,13 @@
       "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/ekaterinburg_map.json"
     },
     {
+      "id": "izhevsk",
+      "name": "Ижевск",
+      "version": 6,
+      "minAppVersion": 11,
+      "url": "https://raw.githubusercontent.com/xtamsw/tlt.xtamsw.metrolines/main/cities/izhevsk_map.json"
+    },
+    {
       "id": "omsk",
       "name": "Омск",
       "version": 6,
