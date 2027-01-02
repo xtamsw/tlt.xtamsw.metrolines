@@ -5,8 +5,7 @@
       "subtitle": "Бюджет, дела, кухня, здоровье",
       "url": "https://www.rustore.ru/catalog/app/tlt.xtamsw.budzhet",
       "packageName": "tlt.xtamsw.budzhet",
-      "icon": "📋",
-      "badge": "RuStore",
+      "badge": "RuStore/GitHub",
       "links": [
         {
           "label": "RuStore",
@@ -23,7 +22,7 @@
       "subtitle": "Дороги, метро, электрички",
       "url": "https://www.rustore.ru/catalog/app/tlt.xtamsw.wallpaper",
       "packageName": "tlt.xtamsw.wallpaper",
-      "icon": "🌆",
+      "badge": "RuStore/GitHub",
       "links": [
         {
           "label": "RuStore",
@@ -40,14 +39,14 @@
       "subtitle": "Учёт работы в такси, доставке и трат на авто",
       "url": "https://github.com/xtamsw/tlt.xtamsw.driver/releases",
       "packageName": "tlt.xtamsw.driver",
-      "icon": "🚕"
+      "badge": "GitHub",
     },
     {
       "title": "Кондитерка",
       "subtitle": "Учёт заказов, рецептов и себестоимости",
       "url": "https://github.com/xtamsw/tlt.xtamsw.bakery/releases",
       "packageName": "tlt.xtamsw.bakery",
-      "icon": "🍰"
+      "badge": "GitHub",
     }
   ]
 }
